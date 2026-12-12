@@ -11,7 +11,6 @@ import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.ModifyVariable;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
@@ -20,13 +19,6 @@ abstract class SoundEngineMixin {
     @Shadow @Final private Map<SoundInstance, ChannelAccess.ChannelHandle> instanceToChannel;
     @Shadow protected abstract float calculateVolume(SoundInstance sound);
     @Unique private long soundDimmer$lastRevision;
-
-    // play() stores raw volume, attenuation range, then the final channel volume.
-    // Leave the first two untouched so distance and subtitle notifications stay vanilla.
-    @ModifyVariable(method = "play", at = @At("STORE"), ordinal = 2, allow = 1)
-    private float soundDimmer$onPlay(float volume, SoundInstance sound) {
-        return Dimmer.volume(sound, volume, true);
-    }
 
     @Inject(method = "calculateVolume(Lnet/minecraft/client/resources/sounds/SoundInstance;)F",
             at = @At("RETURN"), cancellable = true)
