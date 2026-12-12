@@ -1,0 +1,19 @@
+{
+  "sound_dimmer.title": "Sound Dimmer",
+  "sound_dimmer.search": "Search sounds and mods",
+  "sound_dimmer.recent": "Recent",
+  "sound_dimmer.sounds": "All sounds",
+  "sound_dimmer.mods": "Mods",
+  "sound_dimmer.session": "This session",
+  "sound_dimmer.saved": "Remember",
+  "sound_dimmer.scope_hint": "Switch between saved and temporary volume changes.",
+  "sound_dimmer.previous": "Previous page",
+  "sound_dimmer.next": "Next page",
+  "sound_dimmer.empty": "No matching sounds",
+  "sound_dimmer.mute": "Mute",
+  "sound_dimmer.unmute": "Unmute",
+  "sound_dimmer.reset": "Reset",
+  "sound_dimmer.preview": "Preview %s",
+  "sound_dimmer.read_error": "Can't read settings. Changes are temporary.",
+  "sound_dimmer.write_error": "Can't save settings. Close again for this session."
+}

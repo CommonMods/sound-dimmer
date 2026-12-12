@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.commonmods.sounddimmer.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "PlayVolumeMixin",
+    "SoundEngineMixin",
+    "SoundOptionsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

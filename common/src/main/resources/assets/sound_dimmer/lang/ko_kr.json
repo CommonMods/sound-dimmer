@@ -1,0 +1,19 @@
+{
+  "sound_dimmer.title": "Sound Dimmer",
+  "sound_dimmer.search": "소리 및 모드 검색",
+  "sound_dimmer.recent": "최근 소리",
+  "sound_dimmer.sounds": "모든 소리",
+  "sound_dimmer.mods": "모드",
+  "sound_dimmer.session": "이번만",
+  "sound_dimmer.saved": "항상 저장",
+  "sound_dimmer.scope_hint": "음량 변경 사항을 저장하거나 이번 게임에서만 적용합니다.",
+  "sound_dimmer.previous": "이전 페이지",
+  "sound_dimmer.next": "다음 페이지",
+  "sound_dimmer.empty": "일치하는 소리가 없습니다",
+  "sound_dimmer.mute": "음소거",
+  "sound_dimmer.unmute": "해제",
+  "sound_dimmer.reset": "초기화",
+  "sound_dimmer.preview": "%s 미리 듣기",
+  "sound_dimmer.read_error": "설정을 읽을 수 없습니다. 변경 사항은 이번에만 적용됩니다.",
+  "sound_dimmer.write_error": "저장할 수 없습니다. 다시 닫으면 이번에만 적용됩니다."
+}

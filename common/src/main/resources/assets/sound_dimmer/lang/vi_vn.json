@@ -1,0 +1,19 @@
+{
+  "sound_dimmer.title": "Sound Dimmer",
+  "sound_dimmer.search": "Tìm âm thanh và mod",
+  "sound_dimmer.recent": "Gần đây",
+  "sound_dimmer.sounds": "Tất cả",
+  "sound_dimmer.mods": "Mod",
+  "sound_dimmer.session": "Phiên này",
+  "sound_dimmer.saved": "Lưu lâu dài",
+  "sound_dimmer.scope_hint": "Chọn lưu mức âm lượng mới hoặc chỉ áp dụng cho phiên chơi này.",
+  "sound_dimmer.previous": "Trang trước",
+  "sound_dimmer.next": "Trang sau",
+  "sound_dimmer.empty": "Không tìm thấy âm thanh",
+  "sound_dimmer.mute": "Tắt âm",
+  "sound_dimmer.unmute": "Bật âm",
+  "sound_dimmer.reset": "Đặt lại",
+  "sound_dimmer.preview": "Nghe thử %s",
+  "sound_dimmer.read_error": "Không đọc được cài đặt. Thay đổi chỉ có hiệu lực tạm thời.",
+  "sound_dimmer.write_error": "Không lưu được. Đóng lần nữa để thoát."
+}

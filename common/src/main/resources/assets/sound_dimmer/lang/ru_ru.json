@@ -1,0 +1,19 @@
+{
+  "sound_dimmer.title": "Sound Dimmer",
+  "sound_dimmer.search": "Поиск звуков и модов",
+  "sound_dimmer.recent": "Недавние",
+  "sound_dimmer.sounds": "Все звуки",
+  "sound_dimmer.mods": "Моды",
+  "sound_dimmer.session": "На сеанс",
+  "sound_dimmer.saved": "Постоянно",
+  "sound_dimmer.scope_hint": "Выберите, сохранять ли громкость при выходе из игры.",
+  "sound_dimmer.previous": "Назад",
+  "sound_dimmer.next": "Вперёд",
+  "sound_dimmer.empty": "Звуки не найдены",
+  "sound_dimmer.mute": "Без звука",
+  "sound_dimmer.unmute": "Включить",
+  "sound_dimmer.reset": "Сбросить",
+  "sound_dimmer.preview": "Прослушать %s",
+  "sound_dimmer.read_error": "Не удалось прочитать настройки. Изменения временные.",
+  "sound_dimmer.write_error": "Не сохранено. Для выхода закройте ещё раз."
+}
