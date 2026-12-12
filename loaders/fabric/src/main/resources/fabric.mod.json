@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "sound_dimmer",
+  "version": "${modVersion}",
+  "name": "Sound Dimmer",
+  "description": "Adjust individual Minecraft sounds and quickly quiet the ones you just heard.",
+  "authors": [
+    "CommonMods"
+  ],
+  "contact": {
+    "sources": "https://github.com/CommonMods/sound-dimmer",
+    "issues": "https://github.com/CommonMods/sound-dimmer/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "sound_dimmer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "=${mc}",
+    "java": ">=${jdk}",
+    "fabric-api": "*"
+  },
+  "icon": "assets/sound_dimmer/icon.png"
+}
