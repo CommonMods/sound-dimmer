@@ -1,0 +1,19 @@
+{
+  "sound_dimmer.title": "Sound Dimmer",
+  "sound_dimmer.search": "Töne und Mods suchen",
+  "sound_dimmer.recent": "Zuletzt",
+  "sound_dimmer.sounds": "Alle Töne",
+  "sound_dimmer.mods": "Mods",
+  "sound_dimmer.session": "Nur jetzt",
+  "sound_dimmer.saved": "Dauerhaft",
+  "sound_dimmer.scope_hint": "Änderungen nur bis zum Beenden des Spiels oder dauerhaft übernehmen.",
+  "sound_dimmer.previous": "Vorige Seite",
+  "sound_dimmer.next": "Nächste Seite",
+  "sound_dimmer.empty": "Keine passenden Töne",
+  "sound_dimmer.mute": "Stumm",
+  "sound_dimmer.unmute": "Ton an",
+  "sound_dimmer.reset": "Zurücksetzen",
+  "sound_dimmer.preview": "%s anhören",
+  "sound_dimmer.read_error": "Einstellungen nicht lesbar. Änderungen gelten nur vorübergehend.",
+  "sound_dimmer.write_error": "Nicht gespeichert. Zum Beenden erneut schließen."
+}

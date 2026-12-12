@@ -1,0 +1,19 @@
+{
+  "sound_dimmer.title": "Sound Dimmer",
+  "sound_dimmer.search": "搜索声音和模组",
+  "sound_dimmer.recent": "最近播放",
+  "sound_dimmer.sounds": "全部声音",
+  "sound_dimmer.mods": "模组",
+  "sound_dimmer.session": "仅本次",
+  "sound_dimmer.saved": "永久保存",
+  "sound_dimmer.scope_hint": "选择仅在本次游戏中调整音量，或保存设置。",
+  "sound_dimmer.previous": "上一页",
+  "sound_dimmer.next": "下一页",
+  "sound_dimmer.empty": "未找到匹配的声音",
+  "sound_dimmer.mute": "静音",
+  "sound_dimmer.unmute": "取消静音",
+  "sound_dimmer.reset": "重置",
+  "sound_dimmer.preview": "试听 %s",
+  "sound_dimmer.read_error": "无法读取设置。更改仅本次有效。",
+  "sound_dimmer.write_error": "无法保存设置。再次关闭以仅在本次游戏中应用更改。"
+}

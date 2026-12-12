@@ -1,0 +1,19 @@
+{
+  "sound_dimmer.title": "Sound Dimmer",
+  "sound_dimmer.search": "音・MODを検索",
+  "sound_dimmer.recent": "最近の音",
+  "sound_dimmer.sounds": "すべての音",
+  "sound_dimmer.mods": "MOD",
+  "sound_dimmer.session": "今回のみ",
+  "sound_dimmer.saved": "次回も適用",
+  "sound_dimmer.scope_hint": "音量の変更を今回のプレイだけにするか、次回以降も使うか選びます。",
+  "sound_dimmer.previous": "前のページ",
+  "sound_dimmer.next": "次のページ",
+  "sound_dimmer.empty": "該当する音がありません",
+  "sound_dimmer.mute": "消音",
+  "sound_dimmer.unmute": "解除",
+  "sound_dimmer.reset": "リセット",
+  "sound_dimmer.preview": "%s を試聴",
+  "sound_dimmer.read_error": "設定を読み込めません。変更は今回のみ有効です。",
+  "sound_dimmer.write_error": "保存できません。もう一度閉じると今回のみ有効です。"
+}
