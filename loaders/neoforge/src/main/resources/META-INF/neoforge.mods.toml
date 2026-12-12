@@ -4,7 +4,7 @@ license="MIT"
 issueTrackerURL="https://github.com/CommonMods/sound-dimmer/issues"
 
 [[mods]]
-logoFile="assets/sound_dimmer/icon.png"
+${iconKey}="assets/sound_dimmer/icon.png"
 modId="${modId}"
 version="${modVersion}"
 displayName="${modName}"
