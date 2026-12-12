@@ -6,7 +6,9 @@ Adjust the volume of a single Minecraft sound, even if you don't know what it's 
 
 [日本語](docs/ja.md) · [Português do Brasil](docs/pt-BR.md) · [Deutsch](docs/de.md) · [Español](docs/es.md) · [Français](docs/fr.md) · [简体中文](docs/zh-CN.md) · [한국어](docs/ko.md) · [Русский](docs/ru.md) · [Tiếng Việt](docs/vi.md)
 
-![Sound Dimmer in use](docs/preview.png)
+![Searching for portal sounds and adjusting one volume in Minecraft](docs/demo.gif)
+
+[View a still screenshot](docs/preview.png)
 
 ## Find the sound
 
