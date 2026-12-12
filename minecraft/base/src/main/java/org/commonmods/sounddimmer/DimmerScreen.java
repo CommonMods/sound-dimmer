@@ -85,7 +85,7 @@ public final class DimmerScreen extends MixerBackground {
         int x = (width - w) / 2;
         int scopeWidth = Math.min(w / 2, Math.max(font.width(text("session")), font.width(text("saved"))) + 24);
         status = label(title, x, 7, w);
-        if (Dimmer.sessionOnly) status.setMessage(text("read_error"));
+        if (Dimmer.sessionOnly) center(status, text("read_error"), x, w);
         EditBox search = addRenderableWidget(new EditBox(font, x + 1, 24, w - scopeWidth - 6, 18, text("search")));
         search.setHint(text("search"));
         search.setMaxLength(128);
@@ -145,7 +145,17 @@ public final class DimmerScreen extends MixerBackground {
     }
 
     private StringWidget label(Component message, int x, int y, int w) {
-        return addRenderableWidget(new StringWidget(x, y, w, 10, message, font));
+        StringWidget label = addRenderableWidget(new StringWidget(x, y, w, 10, message, font));
+        center(label, message, x, w);
+        return label;
+    }
+
+    // Newer StringWidget versions draw at the left edge of the widget.
+    private void center(StringWidget label, Component message, int left, int span) {
+        int measured = Math.min(span, font.width(message));
+        label.setMessage(message);
+        label.setWidth(measured);
+        label.setX(left + (span - measured) / 2);
     }
 
     private void refresh() {
@@ -168,7 +178,8 @@ public final class DimmerScreen extends MixerBackground {
         page = Math.max(0, Math.min(page, pages - 1));
         previous.active = page > 0;
         next.active = page + 1 < pages;
-        pageLabel.setMessage(Component.literal((page + 1) + " / " + pages));
+        int left = previous.getX() + previous.getWidth();
+        center(pageLabel, Component.literal((page + 1) + " / " + pages), left, next.getX() - left);
         Visibility.set(empty, results.isEmpty());
         for (int i = 0; i < rows.size(); i++) {
             int index = page * rows.size() + i;
@@ -212,7 +223,7 @@ public final class DimmerScreen extends MixerBackground {
     public void onClose() {
         if (Dimmer.save()) Navigation.open(parent);
         else {
-            status.setMessage(text("write_error"));
+            center(status, text("write_error"), 6, width - 12);
             Dimmer.sessionOnly = true;
         }
     }
